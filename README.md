@@ -40,6 +40,8 @@
 
 [Датасет для заочников](https://github.com/Valentin-Arkov/Analytics/blob/main/files/cleaned_data.csv)
 
+[Биржевые индексы - практика](https://github.com/Valentin-Arkov/Analytics/blob/main/files/MOEX.pdf)
+
 # Комментарии
 
 ## Работа в Colab
