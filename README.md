@@ -1,5 +1,7 @@
 # Отчеты
 
+[Анонимный опрос по результатам изучения курса](https://forms.yandex.ru/u/6b28bfa5902902c30dab7580)
+
 [Форма загрузки отчетов ИН-ИСП-101Мз](https://forms.yandex.ru/u/6aeed8cf6d2d73decce02635)
 
 [Форма загрузки отчетов ИВТ-401 Лекции](https://forms.yandex.ru/u/6ac7296ae010dbd56f4bb99d)
